@@ -14,7 +14,7 @@ Python, SQL, R, SAS Enterprise Miner, Tableau, Power BI, Excel, NodeXL Pro
 
 ### Find me
 - LinkedIn: https://www.linkedin.com/in/roja-katabatthula
-- Portfolio: https://claude.ai/artifact/EFVeaKkgdh8gnNZingbpbf
+- Portfolio: https://rojakatabatthula.github.io
 - Email: roja.kaatabatthula@gmail.com
 
 I am looking for Summer 2027 internships in data science, consumer analytics and retail.
